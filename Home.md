@@ -5,7 +5,7 @@ Like its big sister [LoGiVi](https://bitbucket.org/rmcode/logivi), LoFiVi was in
 
 LoFiVi mainly started as a test bed for LoGiVi. I wanted to be able to play around with the creation of a graph and the physical forces needed to create a decent layout. Since the creation of a graph in LoFiVi is far more simple than in LoGiVi, I can use it to find the best way to represent that graph in code, while making it easy (and efficient) to apply forces and update it.
 
-![Example](https://bytebucket.org/rmcode/lofivi/wiki/media/pz_lofivi.png)
+![Example](https://github.com/rm-code/lofivi/wiki/media/pz_lofivi.png)
 
 Note: The physical simulation of the graph currently runs at O(n^2). For me it handles about 100 nodes at 60 fps without problems. Optimisation is on top of my todo-list right now.
 
