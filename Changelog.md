@@ -15,6 +15,7 @@
 
 ### Other Changes
 - Files are sorted based on their extension before being placed around the folder nodes
+- File nodes now use an image instead of a circle rendered to a canvas to display themselves
 
 --------
 
