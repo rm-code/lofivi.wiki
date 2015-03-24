@@ -9,7 +9,7 @@ LoFiVi mainly started as a test bed for LoGiVi. I wanted to be able to play arou
 
 Note: The physical simulation of the graph currently runs at O(n^2). For me it handles about 100 nodes at 60 fps without problems. Optimisation is on top of my todo-list right now.
 
-[__Changelog__](https://bitbucket.org/rmcode/lofivi/wiki/Changelog) | [__Source__](https://github.com/rm-code/lofivi) | [__Bug Tracker__](https://github.com/rm-code/lofivi/issues) | [__Downloads__](https://bitbucket.org/rmcode/lofivi/downloads)
+[__Changelog__](https://github.com/rm-code/lofivi/wiki/Changelog) | [__Source__](https://github.com/rm-code/lofivi) | [__Bug Tracker__](https://github.com/rm-code/lofivi/issues) | [__Downloads__](https://bitbucket.org/rmcode/lofivi/downloads)
 
 ---
 
