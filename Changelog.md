@@ -9,13 +9,16 @@
 - Added keybinding to toggle fullscreen mode
 - Added option to display a logo on screen (position and size can be changed in the config file)
 - Added mouse dragging, which allows the user to move nodes around freely
+- Added option to change the movement speed of folder nodes in the config file
 
 ### Fixes
 - Fixed #10 - Clamp camera's zoom values
+- Fixed sections of the panel getting highlighted while the panel was dragged around, resized or scrolled
 
 ### Other Changes
 - Files are sorted based on their extension before being placed around the folder nodes
 - File nodes now use an image instead of a circle rendered to a canvas to display themselves
+- Improved the controls for dragging and resizing the panel
 
 --------
 
