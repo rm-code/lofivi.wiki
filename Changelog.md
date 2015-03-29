@@ -2,6 +2,13 @@
 
 --------
 
+## Version xxxx - unreleased
+
+### Fixes
+- Fixed #3 - Panel isn't hidden by default when the graph is recreated.
+
+--------
+
 ## Version 0121 - 29/03/2015
 
 ### Additions
@@ -12,7 +19,7 @@
 - Added option to change the movement speed of folder nodes in the config file
 
 ### Fixes
-- Fixed #10 - Clamp camera's zoom values
+- Fixed #B10 - Clamp camera's zoom values
 - Fixed sections of the panel getting highlighted while the panel was dragged around, resized or scrolled
 
 ### Other Changes
@@ -35,8 +42,8 @@
 - Added a panel which now contains the file extension list
 
 ### Fixes
-- Fixed #6 - Correctly log files without extension
-- Fixed #9 - Correctly exlude files and folders when graph is reset
+- Fixed #B6 - Correctly log files without extension
+- Fixed #B9 - Correctly exlude files and folders when graph is reset
 
 ### Other Changes
 - Improved folder label style and position
@@ -49,7 +56,7 @@
 
 ### Additions
 - Added a config file
-- Added option to ignore certain files and folders by specifying an ignore list in the config file (Closes #4)
+- Added option to ignore certain files and folders by specifying an ignore list in the config file (Closes #B4)
 - Added option for a custom background color
 - Added option to assign a custom color to a file extension
 - Added more statistics to the debug overlay
@@ -62,7 +69,7 @@
 - Files nodes are no longer affected by physical forces, but instead are using a precalculated layout around their parent folder node
 - Use delta time to make movement frame independent
 - Increase speed at which nodes move (should make the graph settle quicker)
-- Root is now the _topmost_ folder of the graph (Closes #3)
+- Root is now the _topmost_ folder of the graph (Closes #B3)
 
 --------
 
@@ -74,8 +81,8 @@
 - Added function to recreate the graph by pressing the R-Key
 
 ### Fixes
-- Fixed #1 - File counter is reset when the graph is regenerated
-- Fixed #2 - Forces are limited to prevent excessive movement
+- Fixed #B1 - File counter is reset when the graph is regenerated
+- Fixed #B2 - Forces are limited to prevent excessive movement
 
 --------
 
