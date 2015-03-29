@@ -2,7 +2,7 @@
 
 --------
 
-## Version 00xx - unreleased
+## Version 0121 - 29/03/2015
 
 ### Additions
 - Added option to de-/activate fullscreen mode in the config file
@@ -44,6 +44,7 @@
 - File list is drawn on top of the graph
 
 --------
+
 ## Version 0060 - 23/02/2015
 
 ### Additions
