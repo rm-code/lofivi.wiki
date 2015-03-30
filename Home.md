@@ -1,9 +1,9 @@
 #LoFiVi - Wiki
 LoFiVi uses a force-directed graph to visualise folder structures. It was written from scratch using [Lua](http://www.lua.org/) and the [LÖVE](https://love2d.org/) framework. 
 
-Like its big sister [LoGiVi](https://bitbucket.org/rmcode/logivi), LoFiVi was inspired by other visualisation software like [Gource](https://code.google.com/p/gource/) or [Cytoscape](http://www.cytoscape.org/). I always was quite intrigued by the beautiful graphs they created and therefore wanted to learn how to make use of the [force-directed layout](http://en.wikipedia.org/wiki/Force-directed_graph_drawing) myself.
+Like its big sister [LoGiVi](https://github.com/rm-code/logivi), LoFiVi was inspired by other visualisation software like [Gource](https://code.google.com/p/gource/) or [Cytoscape](http://www.cytoscape.org/). I always was quite intrigued by the beautiful graphs they created and therefore wanted to learn how to make use of the [force-directed layout](http://en.wikipedia.org/wiki/Force-directed_graph_drawing) myself.
 
-LoFiVi mainly started as a test bed for LoGiVi. I wanted to be able to play around with the creation of a graph and the physical forces needed to create a decent layout. Since the creation of a graph in LoFiVi is far more simple than in LoGiVi, I can use it to find the best way to represent that graph in code, while making it easy (and efficient) to apply forces and update it.
+LoFiVi mainly started as a test bed for [LoGiVi](https://github.com/rm-code/logivi). I wanted to be able to play around with the creation of a graph and the physical forces needed to create a decent layout. Since the creation of a graph in LoFiVi is far more simple than in LoGiVi, I can use it to find the best way to represent that graph in code, while making it easy (and efficient) to apply forces and update it.
 
 ![Example](https://github.com/rm-code/lofivi/wiki/media/pz_lofivi.png)
 
