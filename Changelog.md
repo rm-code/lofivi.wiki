@@ -5,7 +5,9 @@
 ## Version xxxx - unreleased
 
 ### Fixes
-- Fixed #3 - Panel isn't hidden by default when the graph is recreated.
+- Fixed [#4](https://github.com/rm-code/lofivi/issues/4) - Small nodes no longer get swallowed by bigger nodes.
+- Fixed [#3](https://github.com/rm-code/lofivi/issues/3) - Panel isn't hidden by default when the graph is recreated.
+- Fixed [#1](https://github.com/rm-code/lofivi/issues/1) - Labels no longer rotate with the camera.
 
 --------
 
